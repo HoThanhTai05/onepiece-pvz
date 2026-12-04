@@ -3132,8 +3132,8 @@ export class GameManager {
 
     ctx.fillStyle = '#f1c40f';
     ctx.font = '900 20px "Segoe UI", sans-serif';
-    ctx.strokeText('ONE PIECE • MARINE TOWER DEFENSE (VERSION 6)', 534, 174);
-    ctx.fillText('ONE PIECE • MARINE TOWER DEFENSE (VERSION 6)', 534, 174);
+    ctx.strokeText('ONE PIECE • MARINE TOWER DEFENSE', 534, 174);
+    ctx.fillText('ONE PIECE • MARINE TOWER DEFENSE', 534, 174);
     ctx.restore();
 
     this.renderVolumeSlider(ctx, this.getVolumeRect());
