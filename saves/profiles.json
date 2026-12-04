@@ -1,5 +1,5 @@
 {
-  "lastActive": "Thành Tài",
+  "lastActive": "Thuyền Trưởng Hải Quân",
   "profiles": {
     "thuyền trưởng hải quân": {
       "username": "Thuyền Trưởng Hải Quân",
@@ -37,7 +37,7 @@
         "MIHAWK",
         "AKAINU"
       ],
-      "goldBars": 7,
+      "goldBars": 8,
       "maxDeckSlots": 8,
       "shopUpgrades": {
         "EXTRA_SLOT": 1,
@@ -47,7 +47,7 @@
         "DF_KIRA_DEFENSE": 0,
         "DF_GOLD_ADMIRAL": 0
       },
-      "updatedAt": 1795747358882
+      "updatedAt": 1796366592812
     },
     "thành tài": {
       "username": "Thành Tài",

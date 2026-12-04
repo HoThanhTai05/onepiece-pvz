@@ -75,7 +75,7 @@ export const UNIT_TYPES = {
     maxHp: 3000,                          // Máu giáp cực dày chặn bước tiến Hải Tặc
     damage: 0,                            // Không tấn công
     unlockStage: 2,                       // Nhận sau khi thắng Màn 1 (dùng từ Màn 2)
-    description: 'Giáp sắt cực trâu (4000 HP), che chắn cản bước tiến hải tặc.'
+    description: 'Giáp sắt cực trâu (3000 HP), che chắn cản bước tiến hải tặc.'
   },
 
   // --------------------------------------------------------------------------
@@ -91,10 +91,10 @@ export const UNIT_TYPES = {
     cooldown: 18.0,                       // Thời gian hồi thẻ bài trước khi đặt mìn tiếp (giây)
     maxHp: 300,                           // Máu của mìn lúc đang chôn chờ nạp (bị cắn sẽ mất mìn)
     damage: 1500,                         // Sát thương nổ khi hải tặc dẫm trúng (XUYÊN GIÁP)
-    armTime: 8.5,                         // Thời gian chôn nạp mìn trước khi trồi lên sẵn sàng nổ (giây)
+    armTime: 10,                         // Thời gian chôn nạp mìn trước khi trồi lên sẵn sàng nổ (giây)
     blastRadiusCols: 0.9,                 // Bán kính nổ theo số ô quanh mìn (0.9 = nổ ngay ô đó + lân cận sát)
     unlockStage: 3,                       // Nhận sau khi thắng Màn 2 (dùng từ Màn 3)
-    description: 'Mìn rẻ 25B: chôn 8.5s để nạp, sau đó trồi lên. Hải tặc dẫm trúng sẽ nổ 1800 DMG xuyên giáp!'
+    description: 'Mìn 25B: chôn 10s để nạp, sau đó trồi lên. Hải tặc dẫm trúng sẽ nổ 1500 DMG xuyên giáp!'
   },
 
   // --------------------------------------------------------------------------
@@ -152,7 +152,7 @@ export const UNIT_TYPES = {
     damage: 31,                           // Sát thương mũi băng bắn thường
     shootInterval: 1.45,                  // Tốc độ bắn thường (giây/phát)
     projectileKind: 'ice',                // Đạn băng làm chậm 50% tốc độ chạy địch
-    slowDuration: 3.5,                    // Thời gian làm chậm địch khi trúng đạn băng thường (giây)
+    slowDuration: 3.0,                    // Thời gian làm chậm địch khi trúng đạn băng thường (giây)
     skillName: 'Kỷ Băng Hà (Ice Age)',    // Tên tuyệt chiêu
     skillCooldown: 16.0,                  // Thời gian hồi tuyệt chiêu (giây)
     skillInitialRatio: 0.45,              // Phần trăm hồi chiêu chờ sẵn lúc vừa đặt xuống (0.45 = chờ 45%)
@@ -160,7 +160,7 @@ export const UNIT_TYPES = {
     skillFreezeDuration: 2.5,             // Thời gian ĐÓNG BĂNG CỨNG khiến địch đứng im & tắt hồi máu (giây)
     skillColor: '#00d2ff',                // Màu viền aura chiêu
     unlockStage: 7,                       // Nhận sau khi thắng Màn 5 (dùng từ Màn 6)
-    description: 'Bắn đao băng làm chậm 50%. SKILL: Đóng băng cứng cả hàng 3.5s & phá hồi máu Marco!'
+    description: 'Bắn đao băng làm chậm 50%. SKILL: Đóng băng cứng cả hàng 3.0s & phá hồi máu Marco!'
   },
 
   // --------------------------------------------------------------------------
