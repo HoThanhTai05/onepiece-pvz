@@ -1295,9 +1295,10 @@ export class GameManager {
   castSupportSkill(kind) {
     const itemId = kind === 'ICE' ? 'ADMIRAL_SKILL_ICE' : 'ADMIRAL_SKILL_MAGMA';
     const item = SHOP_ITEMS[itemId];
-    if (!this.shopUpgrades[itemId] || this.supportCd[kind] > 0) return;
+    if (!this.shopUpgrades[itemId] || this.shopUpgrades[itemId] <= 0) return;
 
-    this.supportCd[kind] = item.cooldown;
+    this.shopUpgrades[itemId] = Math.max(0, this.shopUpgrades[itemId] - 1);
+    this.saveProgress();
     const goldLv = this.shopUpgrades.DF_GOLD_ADMIRAL || 0;
     const mul = 1 + SHOP_ITEMS.DF_GOLD_ADMIRAL.skillDamagePerLevel * goldLv;
     const dmg = Math.round(item.damage * mul);
@@ -1843,20 +1844,8 @@ export class GameManager {
       { kind: 'MAGMA', id: 'ADMIRAL_SKILL_MAGMA', x: 334, label: '🌋 CỨU VIỆN AKAINU', c1: '#8e1b1b', c2: '#ff4757' }
     ];
     for (const d of defs) {
-      if (!this.shopUpgrades[d.id]) continue;
-      const item = SHOP_ITEMS[d.id];
-      const cd = this.supportCd[d.kind];
-      const ready = cd <= 0;
-      this.renderMenuButton(ctx, d.x, 552, 130, 40, ready ? d.label : `${d.label.slice(0, 2)} ${Math.ceil(cd)}s`, ready ? d.c1 : '#2d3436', ready ? d.c2 : '#636e72', 11);
-      if (!ready) {
-        ctx.save();
-        ctx.fillStyle = 'rgba(0,0,0,0.5)';
-        const w = 130 * (cd / item.cooldown);
-        ctx.beginPath();
-        ctx.roundRect(d.x, 552, w, 40, 9);
-        ctx.fill();
-        ctx.restore();
-      }
+      if (!this.shopUpgrades[d.id] || this.shopUpgrades[d.id] <= 0) continue;
+      this.renderMenuButton(ctx, d.x, 552, 130, 40, d.label, d.c1, d.c2, 11);
     }
   }
 

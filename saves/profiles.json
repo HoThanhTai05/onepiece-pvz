@@ -1,5 +1,5 @@
 {
-  "lastActive": "Thành Tài",
+  "lastActive": "Tai1",
   "profiles": {
     "thuyền trưởng hải quân": {
       "username": "Thuyền Trưởng Hải Quân",
@@ -77,7 +77,12 @@
       },
       "selectedDeck": [
         "DEN_DEN_MUSHI",
-        "MARINE_RIFLE"
+        "SEASTONE_MINE",
+        "CROCODILE",
+        "AOKIJI_ICE",
+        "MIHAWK",
+        "BUSTER_CANNON",
+        "MARINE_SHIELD"
       ],
       "goldBars": 3,
       "maxDeckSlots": 7,
@@ -89,7 +94,7 @@
         "DF_KIRA_DEFENSE": 0,
         "DF_GOLD_ADMIRAL": 0
       },
-      "updatedAt": 1796370857180
+      "updatedAt": 1796381615785
     },
     "test": {
       "username": "Test",
@@ -123,27 +128,42 @@
     },
     "tai1": {
       "username": "Tai1",
-      "maxUnlockedStage": 1,
+      "maxUnlockedStage": 9,
       "unlockedUnits": [
         "DEN_DEN_MUSHI",
-        "MARINE_RIFLE"
+        "MARINE_RIFLE",
+        "MARINE_SHIELD",
+        "SEASTONE_MINE",
+        "BUSTER_CANNON",
+        "MARINE_CAPTAIN",
+        "AOKIJI_ICE",
+        "CROCODILE",
+        "MIHAWK",
+        "AKAINU"
       ],
       "stageStars": {},
       "selectedDeck": [
         "DEN_DEN_MUSHI",
-        "MARINE_RIFLE"
+        "MARINE_SHIELD",
+        "SEASTONE_MINE",
+        "BUSTER_CANNON",
+        "MARINE_CAPTAIN",
+        "AOKIJI_ICE",
+        "CROCODILE",
+        "MIHAWK",
+        "AKAINU"
       ],
-      "goldBars": 0,
-      "maxDeckSlots": 7,
+      "goldBars": 34,
+      "maxDeckSlots": 9,
       "shopUpgrades": {
-        "EXTRA_SLOT": 0,
+        "EXTRA_SLOT": 2,
         "ADMIRAL_SKILL_ICE": 0,
         "ADMIRAL_SKILL_MAGMA": 0,
-        "DF_MERA_SHOOTER": 0,
-        "DF_KIRA_DEFENSE": 0,
-        "DF_GOLD_ADMIRAL": 0
+        "DF_MERA_SHOOTER": 2,
+        "DF_KIRA_DEFENSE": 1,
+        "DF_GOLD_ADMIRAL": 1
       },
-      "updatedAt": 1796367120827
+      "updatedAt": 1796382172279
     }
   }
 }
