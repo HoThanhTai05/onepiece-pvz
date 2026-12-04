@@ -1,5 +1,5 @@
 {
-  "lastActive": "Tai1",
+  "lastActive": "Thành Tài",
   "profiles": {
     "thuyền trưởng hải quân": {
       "username": "Thuyền Trưởng Hải Quân",
@@ -77,24 +77,26 @@
       },
       "selectedDeck": [
         "DEN_DEN_MUSHI",
+        "MARINE_SHIELD",
         "SEASTONE_MINE",
-        "CROCODILE",
-        "AOKIJI_ICE",
-        "MIHAWK",
         "BUSTER_CANNON",
-        "MARINE_SHIELD"
+        "MARINE_CAPTAIN",
+        "AOKIJI_ICE",
+        "CROCODILE",
+        "MIHAWK",
+        "AKAINU"
       ],
-      "goldBars": 3,
-      "maxDeckSlots": 7,
+      "goldBars": 49,
+      "maxDeckSlots": 9,
       "shopUpgrades": {
-        "EXTRA_SLOT": 0,
+        "EXTRA_SLOT": 2,
         "ADMIRAL_SKILL_ICE": 0,
         "ADMIRAL_SKILL_MAGMA": 0,
-        "DF_MERA_SHOOTER": 0,
-        "DF_KIRA_DEFENSE": 0,
-        "DF_GOLD_ADMIRAL": 0
+        "DF_MERA_SHOOTER": 1,
+        "DF_KIRA_DEFENSE": 1,
+        "DF_GOLD_ADMIRAL": 1
       },
-      "updatedAt": 1796381615785
+      "updatedAt": 1796382489020
     },
     "test": {
       "username": "Test",
