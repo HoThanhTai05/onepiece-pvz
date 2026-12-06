@@ -3559,11 +3559,31 @@ export class GameManager {
     ctx.stroke();
 
     const tips = [
-      { icon: '🎨', title: '1. Đồ Họa 3D Chân Thực Chuẩn PvZ & Lưới Khớp Mọi Ải', desc: 'Toàn bộ Hải Quân, Hải Tặc, Chiến Hạm & 4 bản đồ (Cỏ, Cát, Boong Tàu, Băng Marineford) được nâng cấp tạo khối 3D nổi bật, chuẩn 5x9 ô phối cảnh.' },
-      { icon: '💣', title: '2. Mìn 25B & Bom Đôi Buster Call', desc: 'Mìn Hải Lâu Thạch (25 Beli) chôn 8.5s rồi trồi lên, hải tặc dẫm trúng nổ 1800 DMG. Bom Đôi Buster Call + Trái Ác Quỷ (150 Beli) nổ tức thì vùng 3x3 ô (1800 DMG xuyên giáp)!' },
-      { icon: '🪙', title: '3. Vàng Khối & Shop Vàng', desc: 'Hải tặc chết có 20% rơi Vàng Khối (Boss chắc chắn rơi) - chạm để nhặt. Vào SHOP VÀNG mua thêm ô bài (tối đa 9), kỹ năng Đô Đốc Aokiji / Akainu và Trái Ác Quỷ cường hóa. Kéo thanh ⛶ âm lượng để chỉnh tiếng.' },
-      { icon: '🪪', title: '4. Tài Khoản Thuyền Trưởng Lưu Vĩnh Viễn & Tự Sửa Thông Số', desc: 'Chạm "👤 Tên Tài Khoản" ở góc trên trái để lưu vĩnh viễn trên máy chủ. Chỉnh thông số trong Units.js, Pirates.js, Stages.js rồi bấm F5!' },
-      { icon: '⚡', title: '5. Tuyệt Chiêu Đô Đốc & Chế Độ Điện Thoại Toàn Màn Hình', desc: 'Aokiji đóng băng hàng; Crocodile thổi bão cát đẩy lùi; Mihawk chém hắc kiếm xuyên giáp; Akainu dội 5 thiên thạch. Bấm "⛶ Toàn màn hình" để chơi mượt!' }
+      {
+        icon: '⚔️',
+        title: '1. Cách Chơi Cơ Bản & Lưới Chiến Thuật 5x9',
+        desc: 'Thu thập tiền Beli từ Sên Truyền Tin để triệu hồi Hải Quân phòng thủ 5 làn đường trên 4 bản đồ 2D sắc nét. Chạm thẻ lính rồi chạm ô lưới để đặt; dùng Xẻng để gỡ lính khi cần.'
+      },
+      {
+        icon: '💣',
+        title: '2. Mìn 25B & Bom Đôi Buster Call',
+        desc: 'Mìn Hải Lâu Thạch (25 Beli) chôn 8.5s rồi trồi lên, hải tặc dẫm trúng nổ 1800 DMG. Bom Đôi Buster Call (150 Beli) nổ tức thì vùng 3x3 ô (1800 DMG xuyên giáp)!'
+      },
+      {
+        icon: '🪙',
+        title: '3. Vàng Khối & Shop Vàng',
+        desc: 'Hải tặc chết có 20% rơi Vàng Khối (Boss chắc chắn rơi) - chạm để nhặt. Vào SHOP VÀNG mua thêm ô bài (tối đa 9), kỹ năng cứu viện Đô Đốc (tiêu hao 1 lần) và Trái Ác Quỷ cường hóa.'
+      },
+      {
+        icon: '👤',
+        title: '4. Lưu Tiến Độ & Hỗ Trợ Trong Trận',
+        desc: 'Chạm "Tên Tài Khoản" ở góc trên trái để tạo/đổi tài khoản và lưu tiến độ. Khi đánh có thể bật "Tự Động" tung chiêu, tăng tốc x2 và kéo thanh âm lượng tùy ý.'
+      },
+      {
+        icon: '⚡',
+        title: '5. Tuyệt Chiêu Đô Đốc & Chế Độ Toàn Màn Hình',
+        desc: 'Aokiji đóng băng hàng; Crocodile thổi bão cát đẩy lùi; Mihawk chém hắc kiếm xuyên giáp; Akainu dội 5 thiên thạch. Bấm "Toàn màn hình" để chơi mượt trên điện thoại!'
+      }
     ];
 
     let ty = 110;
