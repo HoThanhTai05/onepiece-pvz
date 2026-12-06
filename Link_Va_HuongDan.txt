@@ -1,0 +1,12 @@
+DỰ ÁN: ONE PIECE MARINE PVZ (2D)
+Sinh viên thực hiện: Hồ Thành Tài (Mã Sinh Viên: 23115053122140)
+
+1. Link chơi trực tiếp trên Web (Vercel):
+https://onepiece-pvz.vercel.app/
+
+2. Link Source Code trên GitHub:
+https://github.com/HoThanhTai05/onepiece-pvz
+
+3. Hướng dẫn chạy nhanh:
+- Trên điện thoại Android / Giả lập: Cài đặt trực tiếp file OnePieceMarinePvZ.apk.
+- Trên máy tính (Offline): Giải nén SourceCode.zip và bấm đúp vào file start_game.bat.
