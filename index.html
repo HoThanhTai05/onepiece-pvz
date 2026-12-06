@@ -57,6 +57,38 @@
     <!-- Nút Toàn Màn Hình trên Điện Thoại -->
     <button id="fullscreenBtn" title="Chế độ toàn màn hình">⛶ Toàn màn hình</button>
 
+    <div id="tapToStartOverlay" style="
+      position: fixed; inset: 0; z-index: 9999;
+      background: radial-gradient(circle, rgba(15,23,42,0.85) 0%, rgba(5,8,15,0.96) 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      cursor: pointer; user-select: none; transition: opacity 0.4s ease;
+    ">
+      <h1 style="
+        color: #fff; font-family: 'Segoe UI', sans-serif; font-size: clamp(22px, 4vw, 42px);
+        text-shadow: 0 4px 15px rgba(0,0,0,0.8); margin: 0 0 10px 0; letter-spacing: 2px; text-align: center;
+      ">HẢI QUÂN ĐẠI CHIẾN HẢI TẶC</h1>
+
+      <p style="
+        color: #f1c40f; font-family: 'Segoe UI', sans-serif; font-size: clamp(13px, 2vw, 18px);
+        margin: 0 0 36px 0; letter-spacing: 1px;
+      ">ONE PIECE • MARINE TOWER DEFENSE</p>
+
+      <div style="
+        padding: 14px 32px; border-radius: 8px;
+        background: rgba(14, 19, 28, 0.8); border: 1.5px solid #f1c40f;
+        color: #fff; font-family: 'Segoe UI', sans-serif; font-weight: 700; font-size: 16px;
+        box-shadow: 0 0 20px rgba(241, 196, 15, 0.4);
+        animation: pulseTap 1.6s infinite ease-in-out;
+      ">▶ CHẠM VÀO MÀN HÌNH ĐỂ BẮT ĐẦU</div>
+    </div>
+
+    <style>
+      @keyframes pulseTap {
+        0%, 100% { transform: scale(1); opacity: 0.9; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+    </style>
+
     <!-- Khung Game Canvas Chuẩn 1068x600 -->
     <canvas id="gameCanvas"></canvas>
     <!-- Video nền chạy 1 lần rồi tự đứng im ở khung hình cuối (không có thuộc tính loop) -->
@@ -119,4 +151,21 @@
 
   <script type="module" src="js/main.js"></script>
 </body>
+<script>
+  const overlay = document.getElementById('tapToStartOverlay');
+  overlay.addEventListener('click', () => {
+    // 1. Ẩn màn hình chờ mượt mà
+    overlay.style.opacity = '0';
+    setTimeout(() => overlay.remove(), 400);
+
+    // 2. Mở khóa âm thanh & phát video intro có tiếng
+    if (window.__game) {
+      if (window.__game.audio) window.__game.audio.ensureContext();
+      if (window.__game.titleVideo) {
+        window.__game.titleVideo.muted = false;
+        window.__game.titleVideo.play().catch(() => {});
+      }
+    }
+  }, { once: true });
+</script>
 </html>
